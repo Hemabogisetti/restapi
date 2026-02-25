@@ -1,0 +1,10 @@
+package com.example.demo.repositoty;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.example.demo.models.navbar;
+
+public interface navbarrepository  extends JpaRepository<navbar,Integer>{
+	
+
+}
